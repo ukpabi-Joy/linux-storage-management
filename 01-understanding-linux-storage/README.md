@@ -69,7 +69,7 @@ A typical storage arrangement follows this relationship:
 
 **Figure 1: From EBS Volume to Website File**
 
-![Linux storage layers from EBS volume to website file](../../assets/diagrams/linux-storage-layers.png)
+![Linux storage layers from EBS volume to website file](../assets/diagrams/linux-storage-layers.png)
 
 The illustration helps learners recognise the storage device as the underlying unit that provides capacity before partitions and filesystems are created on it.
 
@@ -101,7 +101,7 @@ This is the name Linux assigned to the primary NVMe storage device on our EC2 in
 
 **Figure 2: A Storage Device**
 
-![A single NVMe storage device representing the complete disk](../../assets/diagrams/storage-device.png)
+![A single NVMe storage device representing the complete disk](../assets/diagrams/storage-device.png)
 
 ### Practical: Listing storage devices
 
@@ -208,11 +208,11 @@ This demonstrates that the capacity of an entire disk and the capacity of an ind
 
 **Figure 3: A Disk Divided into Partitions**
 
-![One disk divided into four partitions](../../assets/diagrams/disk-partitions.png)
+![One disk divided into four partitions](../assets/diagrams/disk-partitions.png)
 
 **Figure 4: Actual `lsblk` Output from the Ubuntu EC2 Instance**
 
-![Actual lsblk output from the Ubuntu EC2 instance](../../assets/images/lsblk-ec2-output.png)
+![Actual lsblk output from the Ubuntu EC2 instance](../assets/images/lsblk-ec2-output.png)
 
 ## 1.3 Understanding Partitions
 
@@ -344,7 +344,7 @@ Some paths, such as `/proc` and `/sys`, are virtual filesystems provided by the 
 
 **Figure 5: Linux Filesystem Hierarchy**
 
-![Linux filesystem hierarchy](../../assets/images/linux-filesystem-hierarchy.png)
+![Linux filesystem hierarchy](../assets/images/linux-filesystem-hierarchy.png)
 
 ### Practical: Identify the filesystem containing the website
 
@@ -444,7 +444,7 @@ This means the filename, inode and actual file data are related, but they are no
 
 **Figure 6: How Filenames, Directory Entries, Inodes and Data Blocks Relate**
 
-![Relationship between filenames, directory entries, inodes and data blocks](../../assets/images/inode-structure.png)
+![Relationship between filenames, directory entries, inodes and data blocks](../assets/images/inode-structure.png)
 
 This distinction becomes important when investigating inode exhaustion.
 
